@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: image-pull-backoff-fixed-pod
+spec:
+  containers:
+  - name: busybox
+    image: busybox  # Valid image
